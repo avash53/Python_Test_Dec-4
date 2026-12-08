@@ -8,4 +8,3 @@ def test_one_plus_two():
     assert a+b == c
 
     #CICD Test
-4rtgrtg
